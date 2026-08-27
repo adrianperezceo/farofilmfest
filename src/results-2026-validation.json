@@ -1,0 +1,50 @@
+{
+  "total_projects": 184,
+  "hosted_categories": 47,
+  "total_placements": 517,
+  "max_category_size": 25,
+  "uncovered_projects": [],
+  "illegal_cross_category_placements": [],
+  "explicit_jury_override_issues": [],
+  "inferred_winner_issues": [],
+  "kareem_final_categories": [
+    "Best Art Direction",
+    "Best Cinematography",
+    "Best Directorial Debut",
+    "Best Drama",
+    "Best Ensemble Cast",
+    "Best Lead Actor",
+    "Best Original Screenplay",
+    "Best Short Film"
+  ],
+  "kareem_expected_categories": [
+    "Best Art Direction",
+    "Best Cinematography",
+    "Best Directorial Debut",
+    "Best Drama",
+    "Best Ensemble Cast",
+    "Best Lead Actor",
+    "Best Original Screenplay",
+    "Best Short Film"
+  ],
+  "screenplay_projects": 43,
+  "screenplay_categories_used": [
+    "Best Action, Sci-Fi or Fantasy",
+    "Best Feature Screenplay",
+    "Best Short Screenplay",
+    "Best Thriller",
+    "Best TV Script",
+    "Best Unproduced Screenplay"
+  ],
+  "screenplay_category_counts": {
+    "Best Action, Sci-Fi or Fantasy": 16,
+    "Best Feature Screenplay": 25,
+    "Best Short Screenplay": 7,
+    "Best Thriller": 14,
+    "Best TV Script": 3,
+    "Best Unproduced Screenplay": 10
+  },
+  "screenplay_uncovered_projects": [],
+  "screenplay_minimum_category_count_under_25_cap": 6,
+  "screenplay_coverage_verified": true
+}

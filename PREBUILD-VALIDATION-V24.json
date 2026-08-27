@@ -1,0 +1,20 @@
+{
+  "version": 24,
+  "checks": {
+    "package_version_24": true,
+    "node_22_or_newer": true,
+    "section_index_bug_removed": true,
+    "production_silent_fallback_removed": true,
+    "strict_live_hydration": true,
+    "hydration_marker_written": true,
+    "validator_checks_hydration": true,
+    "loader_rejected": true,
+    "subtitle_requested": true,
+    "stale_olma_rejected": true,
+    "autonomy_validation": true,
+    "asset_localization_present": true,
+    "five_routes_source_present": true
+  },
+  "pass": true,
+  "note": "Static pre-build validation. Live section hydration and asset vendoring execute on Netlify because this sandbox cannot access the FARO origin."
+}
